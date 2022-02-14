@@ -93,3 +93,12 @@ h2{
   padding-top: 0px;
   text-align: center;
 }
+
+.filter-collection-form-div{
+  margin-top: 50px;
+  max-width: 500px;
+  min-width: 300px;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
